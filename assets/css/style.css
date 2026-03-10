@@ -1,0 +1,114 @@
+/* =========================================================
+   Academic Planner - Global Theme (SAFE Bootstrap friendly)
+   Place file at: assets/css/style.css
+   ========================================================= */
+
+   :root{
+    --ap-sky:#54c8ff;
+    --ap-sky2:#2aa8ff;
+    --ap-night:#081a3a;
+    --ap-deep:#020818;
+  
+    --ap-bg:#f5f8fc;
+    --ap-text:#0b1220;
+    --ap-muted:#667085;
+  
+    --ap-card:#ffffff;
+    --ap-border:rgba(16,24,40,.10);
+  
+    --ap-radius:18px;
+    --ap-shadow:0 10px 28px rgba(0,0,0,.06);
+    --ap-shadow-hover:0 14px 40px rgba(0,0,0,.10);
+  }
+  
+  html, body{ height:100%; }
+  
+  body{
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--ap-bg);
+    color: var(--ap-text);
+  }
+  
+  /* page spacing helper */
+  .ap-page{ padding: 1.25rem 0; }
+  
+  a{ text-decoration:none; }
+  a:hover{ text-decoration:none; }
+  
+  /* NAVBAR - only enhance, don't break bootstrap */
+  .navbar{
+    box-shadow: 0 8px 24px rgba(0,0,0,.06);
+  }
+  .navbar-dark.bg-dark{
+    background: linear-gradient(135deg, var(--ap-night), var(--ap-deep)) !important;
+  }
+  
+  /* CARDS - safe */
+  .card{
+    border: 1px solid var(--ap-border);
+    border-radius: var(--ap-radius);
+    background: var(--ap-card);
+  }
+  .card.shadow-sm{
+    box-shadow: var(--ap-shadow) !important;
+  }
+  .card:hover{
+    box-shadow: var(--ap-shadow-hover);
+  }
+  
+  /* TITLES */
+  .ap-title{ font-weight:800; letter-spacing:.2px; }
+  .ap-subtitle{ color: var(--ap-muted); }
+  
+  /* BUTTONS - safe, minimal override */
+  .btn{ border-radius: 14px; font-weight:700; }
+  
+  .btn-primary{
+    background: linear-gradient(135deg, var(--ap-sky), var(--ap-sky2)) !important;
+    border: none !important;
+  }
+  .btn-primary:hover{ opacity:.95; }
+  
+  .btn-success{ }
+  .btn-warning{ }
+  
+  /* FORMS */
+  .form-control, .form-select{
+    border-radius: 14px;
+    border: 1px solid rgba(16,24,40,.14);
+    padding: .7rem .9rem;
+  }
+  .form-control:focus, .form-select:focus{
+    border-color: rgba(42,168,255,.65);
+    box-shadow: 0 0 0 .2rem rgba(42,168,255,.20);
+  }
+  
+  /* TABLES */
+  .table{ border-radius: 14px; overflow: hidden; }
+  .table thead th{
+    background: rgba(42,168,255,.10);
+    color: #0b1220;
+    font-weight: 800;
+    border-bottom: 1px solid rgba(16,24,40,.12);
+  }
+  .table td, .table th{ vertical-align: middle; }
+  
+  /* BADGES + ALERTS */
+  .badge{ border-radius:999px; padding:.45rem .6rem; }
+  .alert{ border-radius:14px; border: 1px solid rgba(16,24,40,.10); }
+  
+  /* SMALL ANIMATION (optional) */
+  .ap-fade-in{ animation: apFade .5s ease both; }
+  @keyframes apFade{
+    from{ opacity:0; transform: translateY(8px); }
+    to{ opacity:1; transform: translateY(0); }
+  }
+  
+  @media (max-width: 576px){
+    .btn-lg{ padding: .8rem 1rem; }
+    .card{ border-radius: 16px; }
+  }
+  /* Prevent huge stretched cards */
+  .card.h-100{ height: auto !important; }
+
+  
